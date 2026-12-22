@@ -1,4 +1,8 @@
-# medcad
+# MedCAD · Prosthetic design workbench
+
+Explore a sample design, inspect its geometry and review export limits before sharing a mesh.
+
+[Run locally](#run-locally) · [Export notes](#export-notes) · [Project portfolio](https://minagayid.github.io/projects/)
 
 medcad is a dependency-light, Blender-inspired workstation for exploring prosthetic-part geometry and preparing starter meshes for downstream milling or 3D-printing workflows.
 
