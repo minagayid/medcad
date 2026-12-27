@@ -10,6 +10,10 @@ medcad is a dependency-light, Blender-inspired workstation for exploring prosthe
 
 The current prototype covers external prosthetic components and reconstruction-study geometry. It does not design living organs, biological tissue, or clinically approved implants.
 
+![MedCAD workbench with a transtibial socket, part library and geometry controls](docs/previews/overview.jpg)
+
+*Local preview of the built-in training geometry. The center view shows the socket before a scan is loaded. This example is for design review only.*
+
 ## Compare two versions of a part
 
 ```mermaid
