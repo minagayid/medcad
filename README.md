@@ -10,6 +10,18 @@ medcad is a dependency-light, Blender-inspired workstation for exploring prosthe
 
 The current prototype covers external prosthetic components and reconstruction-study geometry. It does not design living organs, biological tissue, or clinically approved implants.
 
+## Compare two versions of a part
+
+```mermaid
+flowchart LR
+    A["Starter part"] --> B["Parameter change"] --> C["Viewport review"]
+    C --> D["Mesh export"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Launch the workbench, choose a custom blank and record its length. Change only the length, then orbit the view to compare the geometry. Restore the original value before testing export. Use sample geometry only.
+
 ## Included in this prototype
 
 - Dark, Blender-like workspace with tool rail, central orbitable viewport, library, properties, and fabrication panels.
