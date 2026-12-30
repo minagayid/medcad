@@ -56,7 +56,7 @@ The repository includes a Windows x64 portable Electron target. On Windows with 
 
 Review dependency download behavior, third-party licensing, build output, and launch checks in [`docs/desktop-packaging.md`](docs/desktop-packaging.md). The local portable build is not signed and is not a reviewed clinical release.
 
-Run the mesh import, starter geometry, and DOM contract smoke tests with:
+Run `npm test` for the complete suite. To isolate a failure, run the corresponding check from the repository root.
 
 ```powershell
 node tests/mesh-import.test.mjs
@@ -64,6 +64,7 @@ node tests/mesh-core.test.mjs
 node tests/dom-contract.test.mjs
 node tests/server.test.mjs
 node tests/desktop-contract.test.mjs
+node tests/transaction-events.test.mjs
 ```
 
 ## Export notes
